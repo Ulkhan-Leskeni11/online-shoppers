@@ -7,6 +7,9 @@ This project investigates whether returning visitors have a higher probability
 of making a purchase than new visitors. We use a Bayesian Beta-Binomial
 model to estimate and compare purchase probabilities for the two groups.
 
+Do returning visitors of an online shop have a higher chance of
+making a purchase than new visitors? How sure can we be about the difference?
+
 2. DATASET
 
 Source: UCI Machine Learning Repository
