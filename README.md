@@ -1,7 +1,6 @@
-GROUP 3 - SDS 207 Bayesian Statistics
 Bayesian Analysis of Online Shopping Purchase Probabilities
 
-1. PROJECT OVERVIEW
+1.PROJECT OVERVIEW
 
 This project investigates whether returning visitors have a higher probability
 of making a purchase than new visitors. We use a Bayesian Beta-Binomial
@@ -10,7 +9,7 @@ model to estimate and compare purchase probabilities for the two groups.
 Do returning visitors of an online shop have a higher chance of
 making a purchase than new visitors? How sure can we be about the difference?
 
-2. DATASET
+2.DATASET
 
 Source: UCI Machine Learning Repository
 Online Shoppers Purchasing Intention Dataset
@@ -35,7 +34,7 @@ The analysis uses base R. No additional packages are required.
 3. Set the working directory to the folder containing both files.
 4. Run the entire script from beginning to end, or enter:
 
-   source("Group3_Analysis.R")
+source("Group3_Analysis.R")
 
 All analysis stages are executed in order. Output folders, figures,
 and CSV tables are generated automatically.
@@ -70,3 +69,7 @@ The sensitivity analysis uses 100,000 draws for the difference interval.
 The posterior predictive check uses 4,000 simulations per group.
 Posterior parameters are calculated analytically, and posterior comparison
 probabilities are calculated using numerical integration.
+
+**What I learned:** I learned how a Bayesian model shows not only which group is
+higher, but also how sure we can be about the difference. Working in a group also
+taught me to keep the code simple so that everyone can run it.
