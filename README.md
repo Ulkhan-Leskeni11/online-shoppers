@@ -21,12 +21,12 @@ A random sample of 4,000 sessions is selected using seed 1.
 After excluding the Other visitor category, 3,980 sessions are used
 for the Bayesian comparison.
 
-3. SOFTWARE REQUIREMENTS
+3.SOFTWARE REQUIREMENTS
 
 R (or RStudio with R installed).
 The analysis uses base R. No additional packages are required.
 
-4. HOW TO RUN THE ANALYSIS
+4.HOW TO RUN THE ANALYSIS
 
 1. Place Group3_Analysis.R and online_shoppers_intention.csv
    in the same folder.
@@ -39,14 +39,14 @@ source("Group3_Analysis.R")
 All analysis stages are executed in order. Output folders, figures,
 and CSV tables are generated automatically.
 
-5. SCRIPT STRUCTURE
+5.SCRIPT STRUCTURE
 
 Part 2: Data preparation and exploratory data analysis (EDA).
 Part 3: Prior specification and Binomial likelihood construction.
 Part 4: Posterior analysis, credible intervals and probability comparison.
 Part 5: Prior sensitivity analysis and posterior predictive checks.
 
-6. GENERATED OUTPUTS
+6.GENERATED OUTPUTS
 
 EDA_Output/       - Exploratory figures (PDF).
 Prior_Output/     - Prior and likelihood figures (PDF).
@@ -61,7 +61,7 @@ The following CSV files are also generated in the working directory:
 - descriptive_statistics.csv
 - model_input.csv
 
-7. REPRODUCIBILITY
+7.REPRODUCIBILITY
 
 Seed 1 is used for random sampling. Seed 207 is used for posterior
 simulation in the sensitivity analysis and posterior predictive checks.
